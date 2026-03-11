@@ -1,0 +1,6 @@
+@PrimeVideo.API_HostAddress = http://localhost:5037
+
+GET {{PrimeVideo.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

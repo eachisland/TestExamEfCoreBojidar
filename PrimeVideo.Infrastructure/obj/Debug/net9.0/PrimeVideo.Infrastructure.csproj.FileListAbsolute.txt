@@ -1,0 +1,17 @@
+C:\Users\pc\PrimeVideo\PrimeVideo.Infrastructure\obj\Debug\net9.0\PrimeVideo.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\pc\PrimeVideo\PrimeVideo.Infrastructure\obj\Debug\net9.0\PrimeVideo.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pc\PrimeVideo\PrimeVideo.Infrastructure\obj\Debug\net9.0\PrimeVideo.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\pc\PrimeVideo\PrimeVideo.Infrastructure\obj\Debug\net9.0\PrimeVideo.Infrastructure.AssemblyInfo.cs
+C:\Users\pc\PrimeVideo\PrimeVideo.Infrastructure\obj\Debug\net9.0\PrimeVideo.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\pc\PrimeVideo\PrimeVideo.Infrastructure\bin\Debug\net9.0\PrimeVideo.Infrastructure.deps.json
+C:\Users\pc\PrimeVideo\PrimeVideo.Infrastructure\bin\Debug\net9.0\PrimeVideo.Infrastructure.dll
+C:\Users\pc\PrimeVideo\PrimeVideo.Infrastructure\bin\Debug\net9.0\PrimeVideo.Infrastructure.pdb
+C:\Users\pc\PrimeVideo\PrimeVideo.Infrastructure\bin\Debug\net9.0\PrimeVideo.Core.dll
+C:\Users\pc\PrimeVideo\PrimeVideo.Infrastructure\bin\Debug\net9.0\PrimeVideo.Core.pdb
+C:\Users\pc\PrimeVideo\PrimeVideo.Infrastructure\obj\Debug\net9.0\PrimeVid.BB67BCA9.Up2Date
+C:\Users\pc\PrimeVideo\PrimeVideo.Infrastructure\obj\Debug\net9.0\PrimeVideo.Infrastructure.dll
+C:\Users\pc\PrimeVideo\PrimeVideo.Infrastructure\obj\Debug\net9.0\refint\PrimeVideo.Infrastructure.dll
+C:\Users\pc\PrimeVideo\PrimeVideo.Infrastructure\obj\Debug\net9.0\PrimeVideo.Infrastructure.pdb
+C:\Users\pc\PrimeVideo\PrimeVideo.Infrastructure\obj\Debug\net9.0\ref\PrimeVideo.Infrastructure.dll
+C:\Users\pc\PrimeVideo\PrimeVideo.Infrastructure\bin\Debug\net9.0\PrimeVideo.Infrastructure.runtimeconfig.json
+C:\Users\pc\PrimeVideo\PrimeVideo.Infrastructure\obj\Debug\net9.0\PrimeVideo.Infrastructure.genruntimeconfig.cache

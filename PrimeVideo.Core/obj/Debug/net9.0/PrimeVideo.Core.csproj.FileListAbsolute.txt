@@ -1,0 +1,11 @@
+C:\Users\pc\PrimeVideo\PrimeVideo.Core\bin\Debug\net9.0\PrimeVideo.Core.deps.json
+C:\Users\pc\PrimeVideo\PrimeVideo.Core\bin\Debug\net9.0\PrimeVideo.Core.dll
+C:\Users\pc\PrimeVideo\PrimeVideo.Core\bin\Debug\net9.0\PrimeVideo.Core.pdb
+C:\Users\pc\PrimeVideo\PrimeVideo.Core\obj\Debug\net9.0\PrimeVideo.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pc\PrimeVideo\PrimeVideo.Core\obj\Debug\net9.0\PrimeVideo.Core.AssemblyInfoInputs.cache
+C:\Users\pc\PrimeVideo\PrimeVideo.Core\obj\Debug\net9.0\PrimeVideo.Core.AssemblyInfo.cs
+C:\Users\pc\PrimeVideo\PrimeVideo.Core\obj\Debug\net9.0\PrimeVideo.Core.csproj.CoreCompileInputs.cache
+C:\Users\pc\PrimeVideo\PrimeVideo.Core\obj\Debug\net9.0\PrimeVideo.Core.dll
+C:\Users\pc\PrimeVideo\PrimeVideo.Core\obj\Debug\net9.0\refint\PrimeVideo.Core.dll
+C:\Users\pc\PrimeVideo\PrimeVideo.Core\obj\Debug\net9.0\PrimeVideo.Core.pdb
+C:\Users\pc\PrimeVideo\PrimeVideo.Core\obj\Debug\net9.0\ref\PrimeVideo.Core.dll
